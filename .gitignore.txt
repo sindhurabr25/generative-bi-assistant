@@ -1,0 +1,7 @@
+# Hide the vault file containing passwords and keys
+.env
+
+# Hide local python system artifacts
+__pycache__/
+*.pyc
+.DS_Store

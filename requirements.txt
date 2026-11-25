@@ -1,0 +1,5 @@
+streamlit
+pandas
+ollama
+mysql-connector-python
+python-dotenv

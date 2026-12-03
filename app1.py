@@ -132,7 +132,9 @@ if user_prompt := st.chat_input("Ask your database a question..."):
                     # Update the live MySQL View directly
                     if update_powerbi_mysql_view(compiled_sql, user_prompt, x_col, y_col):
                         st.toast("🗄️ Updated MySQL View (`live_ai_view`) for Power BI!")
-
+                    else:
+                        st.warning("⚠️ MySQL query ran, but Power BI table/view failed to update. Check your Anaconda Prompt terminal for the exact MySQL error.")
+                        
                     render_auto_chart(df, visual_spec)
                     st.dataframe(df, use_container_width=True)  
 

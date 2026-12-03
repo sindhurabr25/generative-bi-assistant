@@ -149,6 +149,7 @@ def update_powerbi_mysql_view(sql_query, user_prompt, x_col=None, y_col=None):
         cat_expr = f"CAST(sub.`{x_col}` AS CHAR)" if x_col else "'Total'"
         val_expr = f"CAST(sub.`{y_col}` AS DECIMAL(18,2))" if y_col else "0.00"
 
+        # Update the view Power BI is connected to
         view_sql = f"""
         CREATE OR REPLACE VIEW live_ai_view AS
         SELECT 
@@ -165,7 +166,7 @@ def update_powerbi_mysql_view(sql_query, user_prompt, x_col=None, y_col=None):
         return True
 
     except mysql.connector.Error as db_err:
-        print(f"⚠️ Failed to update MySQL View for Power BI: {db_err}")
+        print(f"⚠️ Failed to update MySQL staging table for Power BI: {db_err}")
         return False
     finally:
         if connection and connection.is_connected():

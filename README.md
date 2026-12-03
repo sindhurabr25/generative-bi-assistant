@@ -3,6 +3,9 @@
 An end-to-end **Generative Business Intelligence (BI)** application that lets non-technical stakeholders query a 100,000+ record e-commerce relational database in plain English, view automated visualizations in **Streamlit**, and sync live results directly to **Power BI Desktop** via a dynamic MySQL View.
 
 ---
+## 🎥 
+
+https://github.com/user-attachments/assets/9c32433a-c3dd-4deb-b446-71bc157a0bfe
 
 ## 🏗️ System Architecture
 
